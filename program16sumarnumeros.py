@@ -1,10 +1,15 @@
 print(f"")
+
 texto = input("Introduzca numeros:")
 suma = 0
 numPar = 0
 sumaPar = 0
 numImpar = 0
 sumaImpar = 0
+
+while(texto.isdigit() == False):
+    texto = input("Introduzca numeros:")
+
 for i in range(len(texto)):
     if(texto[i].isdigit()):
         suma = suma + int(texto[i])
@@ -14,6 +19,9 @@ for i in range(len(texto)):
         else:
             numImpar += 1
             sumaImpar += int(texto[i])
+    else:
+        print(f"no se ha introducido numeros")
+        texto = input("Introduzca numeros:")
 
 print(f"la suma de los numeros es: {suma}")
 print(f"la media es:", suma/len(texto))

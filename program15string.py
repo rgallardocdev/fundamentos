@@ -4,7 +4,7 @@ texto = "primero python"
 
 print(f"upper(): {texto.upper()}")
 print(f"lower(): {texto.lower()}")
-print(f"len(): {len(texto)})")
+print(f"len(): {len(texto)}")
 print(f"replace(o,@): {texto.replace('o','@')}")
 print(f"letra 12: {texto[12]}")
 print(f"find(py): {texto.find('py')}")
