@@ -5,7 +5,8 @@ def controlErrores():
     except Exception as e:
         print("Mensaje de error:", e)
         print("Tipo de error:", type(e).__name__)
-
+    finally:
+        print(f"Esto es el final, haya error o no")
 print(f"")
 
 controlErrores()
