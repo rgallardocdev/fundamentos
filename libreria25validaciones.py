@@ -27,3 +27,16 @@ def validarDNI(numero):
     resto = int(numero) % 23
     return tabla[resto]
 
+def comprobarDNI(dni):
+    tabla = ["T","R","W","A","G","M","Y","F","P","D","X","B","N","J","Z","S","Q","V","H","L","C","K","E","T"]
+    numeros = ""
+    letra = dni[len(dni)-1].upper()
+    for i in range(len(dni)):
+        if (dni[i].isdigit()):
+            numeros += dni[i]
+    resto = int(numeros) % 23
+
+    if (tabla[resto] == letra):
+        return True
+    else:
+        return False

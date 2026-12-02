@@ -1,5 +1,5 @@
 print(f"")
-tabla = ["T","R","W","A","G","M","Y","F","P","D","X","B","N","J","Z","S","Q","V","H","L","C","K","E","T"]
+tabla = ("T","R","W","A","G","M","Y","F","P","D","X","B","N","J","Z","S","Q","V","H","L","C","K","E","T")
 dni = input("Ingrese su DNI: ")
 numeros = ""
 letra = dni[len(dni)-1].upper()
@@ -16,4 +16,4 @@ if (tabla[resto] == letra):
 else:
     print(f"la letra es incorrecta")
 
-print(f"")
+salir = input("pulse ENTER para finalizar")
