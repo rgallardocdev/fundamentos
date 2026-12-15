@@ -10,13 +10,13 @@ print(f"");
 #creamos un cursor 
 miCursor = miConnection.cursor();
 #creamos una consulta
-miSql = "select turno from plantilla group by turno";
+miSql = "select turno, CASE TURNO WHEN 'T' THEN 'TARDE' WHEN 'M' THEN 'MAÑANA' ELSE 'NOCHE' END AS VALOR from plantilla group by turno";
 #ejecuto la consulta
 miCursor.execute(miSql);
 turnos = [];
 contador = 1;
 for row in miCursor:
-    print(f"· ({contador}) {row[0]}");
+    print(f"· ({contador}) {row[1]}");
     turnos.append(row[0]);
     contador += 1;
 opcion = int(input(f"¿Qué turno desea mostrar?"));
